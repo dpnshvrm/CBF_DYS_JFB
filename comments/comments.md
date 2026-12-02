@@ -202,155 +202,69 @@ Xiao, W., Wang, T.-H., Hasani, R., Chahine, M., Amini, A., Li, X., & Rus, D. (20
 
 **Reviewer ELP6 (6)
 
-– Clarify novelty
+On novelty: We respectfully disagree with “incremental”. Both our problem and theory extend substantially from existing work. Please see response to 4KsJ
 
-Please see response to 4Ksj
+On policy quality: Tab 1 reports running and terminal costs averaged over initial states, quantifying trajectory performance, as is standard in high-dim problems. We have highlighted this in draft
 
-– Evaluate trajectory/control quality
+On comparison: We trained the same network without projection on the 6 DI experiment, adding a Gaussian obstacle penalty of weight w to the cost, we evaluated it raw and with a CBF-QP applied at deployment. All methods were tested on 64 shared initial states. With low w, the raw policy collides in 98.44% of runs; adding the QP removes collisions but increases terminal cost G to 0.580, compared with 0.0146 for ours, failing to reach targets, since the policy never saw the projections in training and is pushed outside the regime it learned. With higher w, the policy avoids collisions but becomes conservative, with running cost L=8.661 versus 5.206 for ours. Ours has no collisions with lowest running and terminal costs. Penalties can work, but only with careful tuning, whereas our method gives safety and near optimal solution directly, as in Xiao 2023. Results added to draft
 
-For large scale problems with no ground truth available, reporting average control objectives over paths as we do in Tab. 1 is standard. We will clarify this better.
-
-– Compare against soft penalty policy with online filter
-
-We trained the same network without projection on 6 DI exp, adding a Gaussian obstacle penalty of weight w to cost, we evaluated it raw and with a CBF-QP applied at deployment. All methods tested on 64 shared initial states against an IPOPT hard-constraint solution of the problem as GT. With a low w the raw policy collides in 98% of runs, adding the QP removes the collisions but the trajectories drift from the optimum (MSE to GT 2.9e-2 vs 1.1e-2 for ours), since the policy never saw the projections in training and is pushed outside the regime it learned. With a high w the policy is safe but conservative: MSE to GT is 0.59, 50x worse than ours. Similar differences observed in control objectives. Ours has no collisions and is closest to GT. Penalties can work, but only with careful tuning, whereas our method gives safety and near optimal solution directly, as in Xiao 2023. Will add these to draft.
-
-– Justify Assumptions
-
-Asm. 7 requires bounded variance which is standard in all SGD proofs ( Buttou 2018), also its the average of the h term, which is never 0. Asm 8 is time regularity, also standard but can be stronger, we numerically verify this in Fig 4.
+On Asms: Asm. 7 requires bounded variance which is standard in SGD proofs ( Buttou 2018), also its the average of the h term, which should be nonzero. Asm 8 is time regularity, also standard but can be stronger, we numerically verify this in Fig 4
 
 Reviewer EuaX (6)
 
-– Explain Assump 3 rank condition and implication
+On Asm 3:These are sufficient conditions for convergence. Both DI examples violate the rank condition yet train well in testing; SI and quadcopter can satisfy it. Full row rank ensures uniform contraction of the lifted DYS operator. Weaker conditions on active constraints or the subspace affecting control output can suffice for JFB descent/convergence despite noncontracting auxiliary directions. We have clarified that the theory is sufficient and not necessary
 
-We thank the reviewer for the question. We clarify that our theory is better viewed as a sufficient but not necessary condition for convergence. Both our SI and quadcopter exp satisfy the rank condition. The DI does not, but it nonetheless converges in training, and we show it as a generalization validation of our method. In practice, constraint pruning idea from CBF literature can be used to ensure full row rank, though it is beyond the scope of this work.
+On CBF errors for relaxed baseline: We use high slack penalty for relaxed CVXPY models, we observe no CBF violation in final checkpts
 
-– Compare time at matched cost.
+On coupled constraints: Great point! We added three DI agents with pairwise collision-avoidance CBFs, making the QP inseparable across agents. Over 256 test starts, the best safe DYS-JFB checkpoint has minimum observed separation 0.71 (required: 0.70). At dt=0.02, costs are (4.79, 0.27) for DYS-JFB vs. (4.36, 0.25) for CVXPYLayers, with ~20× lower runtime per epoch. We have included these results and will add a larger coupled example to test scalability beyond CVXPYLayers’ feasible range
 
-Tab. 1 is showing comparable performances as low terminal cost show target reaching. We report  time in Fig. 5 for comparable results and will add more. JFB is 3-4x faster than baselines.
-
-– Report CBF errors for relaxed baseline
-
-We use high slack penalty for relaxed CVXPY models, we observe no CBF violation in final checkpts.
-
-– On coupled agents and constraints
-
-To address this and test coupling, we ran 3 double integrators with a pairwise HOCBF per pair, so each row of A(z) involves two agents and the QP cannot be split across agents. On 256 test starts, the best safe DYS-JFB checkpoint keeps every pair at least d=0.70 apart (min 0.71), performances also comparable against baselines at dt=0.02. (L, G): (4.79, 0.27) for JFB  vs (4.36, 0.25) for CVXPY, at about 20x lower in compute time per epoch for us. New results will be added to draft.
+On time at matched cost: Our focus is training beyond baselines’ computational limits. We already show CVXPY achieves lower costs and can be preferable on smaller problems when IFT is affordable. DYS-JFB uses approximate gradients to reduce compute and memory, enabling the 30 and 100 quadcopter experiment. At this scale, matched-cost timing is unavailable as no baseline can be trained
 
 Reviewer 4Ksj (5)
 
-– Add missing related work
+On related work: Thank you! We have added them to the manuscript.
 
-Thank you for the pointers; we will add them and more.We thank the reviewer and will incorporate them and more.
+On novelty: Thank you for recognizing the convergence analysis. Our contribution is making end-to-end policy training scalable when state-dependent CBF-QPs must be solved and differentiated through at every time step of every training trajectory. We designed the splitting to limit nonsmoothness reaching the primal variable, which enables our analysis including 1) descent for all Clarke Jacobians of the trajectory objective with a nonsmooth layer at every time step (McKenzie et al. a single layer and for a single Clarke Jacobian; Gelphman et al. assume contraction without proof), and 2) stationarity for gradient flow. To our knowledge this is the first such guarantee in control. DYS-JFB also has the lowest per-epoch memory and  time in all examples and is the only method that trains the 100-quadcopter problem.
 
-– Clarify novelty
+On experimental details:We have added and addressed baseline and table details in the main text. In the 100 quadcopter example, both tested baselines exceed GPU memory limit, while DYS-JFB completes training. This demonstrates the scalability advantage motivating our work
 
-We claim a substantial, novel contribution, not a DYS+JFB reuse. We carefully designed the splitting to limit nonsmoothness reaching the primal variable, enabling our convergence proof. No existing analysis applies: McKenzie et al. handle 1 Clarke Jacobian of 1 layer; Gelphman et al. assume contraction and apply only to smooth objectives. We prove contraction & descent for ALL Clarke Jacobians/subgradients of the trajectory objective with a nonsmooth layer at EVERY time step, and gradient flow convergence using NEW TECHNIQUES (Lebourg’s MVT, Dini derivatives). No existing methods can work for the problem and to our knowledge this is the first such guarantee, significant in both results and technicality. Experiment results also show significance, our method is minimum 3-4x faster, memory efficient and the only stable one in high dim problems.
-
-– Move key details to main text.
-
-We agree and will move more experiment details to main text.
-
-– Explain baseline choices and missing/failed results
-
-Baseline choices including CVXPY are standard differentiable layers methods common in relevant works. Failures are either memory overflow or numerical blow up, we will clarify better in writing.
-
-– Correct Tab. 2 highlighting
-
-The current highlight is for combined memory usage, we will clarify in writing.
-
-– Other systems
-
-New results see ELP6 4Ksj and EuaX, we intend to do more in future work.
-
-—-- Samy Version —--
-
-Reviewer 4KsJ (5/3)
-
-On related work: Thanks for the pointers! We have added them to the manuscript.
-
-On novelty: Thank you for recognizing the convergence analysis. Our contribution is making end-to-end policy training scalable when state-dependent CBF-QPs must be solved and differentiated through at every time step of every training trajectory. We designed the splitting to limit nonsmoothness reaching the primal variable, which enables our analysis: descent for all Clarke Jacobians of the trajectory objective with a nonsmooth layer at every time step (McKenzie et al. treat one layer; Gelphman et al. assume contraction), and stationarity for gradient flow. To our knowledge this is the first such guarantee. DYS-JFB also has the lowest per-epoch time in all examples and is the only method that trains the 100-quadcopter problem. Thank you for recognizing our convergence analysis as an important contribution! We make end-to-end policy training scalable when state-dependent CBF-QPs must be solved and differentiated through at every time step of every training trajectory. DYS-JFB makes this repeated computation tractable, while our nonsmooth analysis establishes descent uniformly over Clarke subgradients and stationarity guarantees for idealized gradient flow. We have made this explicit in the manuscript.
-
-On experimental details: We have added baseline details in the main text. The reason why the Quadcopter (100,3) only has results for the proposed method is precisely because no other method can handle this dimensionality - this is the point of this work.
-
-On more complex experiments: Thanks for pointing us to these experiments!
-
-Pm
+On more complex experiments: Thanks for pointing us to these experiments! We intend to extend our work along these lines in the future, additional results are also added, see responses to EuaX and ELP6
 
 Reviewer 8Gh9 (5)
 
-– Explain discrete vs continuous time difference
+On disc. vs. cont. time: We have clarified the scope of cont. time theory relative to disc. implementation. Gaps exist under discretization but is common in CBF theory and QP solvers. Lower tolerance and dt help, we observe no safety violation in our testing
 
-Our theory is in continuous time, and the gap to the discrete implementation is real, as in all sampled-data CBF theory. In the reported experiments we saw no violations. In an extra coupled test, a late network violated at dt=0.2 but was safe at dt<=0.1, so step size and solver tolerance are the levers. Thm 12 is for gradient flow: the nonsmooth CBF layer at every time step rules out standard tools, so we use nonsmooth analysis, and a discrete-step result is open. Training converged in all reported runs. We will state this scope clearly in the revision. All our theory is in continuous time. Under discretization the gap is real, as is standard in CBF theory, we inherit the guarantee in continuous time. Note that we do not observe safety violations in any numerical testing. Thm 12 establishes convergence in gradient flow. Due to nonsmooth CBF layer in every time step rendering most analysis tools infeasible, we have to circumvent them with new techniques from nonsmooth analysis, GD convergence is to our knowledge, simply impossible. Similarly, we do not observe convergence difficulties in actual training. Adjusting solver tolerance or step size can help if violations occur. I will clarify these better in revision.
+On seeded runs: see tab 4 and pg 22 in appendix, we added details
 
-– Clarify terminology “end-to-end”
+On end-to-end learning: we train policy parameters over traj. cost through both the dynamics and CBF layer. This is end-to-end model-based learning; known dynamics do not preclude it
 
-We refer to “end-to-end” as the full pipeline shared between training and deployment without pre or post processing steps, we are open to adjusting the framing as needed.
+On L2O and DC3: L2O learns solvers, not safe control policies and is not fitting baseline. We test DC3's correction (using its repo defaults, only LR tuned) as the safety layer in a 3-coupled agent test. The best result worsened sol. quality by 50% in L and G and only 7% of paths were safe . DYS-JFB, trained identically, was safe 100%. DC3 only gives approximate feasibility with no hard guarantee. We have included this in the draft
 
-– Report seeded run statistics
-
-We report these numbers on page 22 of the appendix, more details on baselines and hyperparameter sweeps will be added.
-
-– Discuss L2O and DC3
-
-DC3 only gives approximate feasibility, not hard safety guarantee; L2O learns solvers, not safe control policies. They aren’t comparable baselines, but we’ll discuss both in related work. More relevant comparisons are also added, please see response to ELP6.
-
-– Clarify novelty
-
-Please see response to 4Ksj
+On novelty: We respectfully disagree. Embedding DYS-JFB in optimal control with CBFs is nontrivial since each state-dependent QP affects subsequent states and safety layers. Prior DYS-JFB theory for a single layer does not apply. Active-set changes further make this composition nonsmooth. We address both the repeated computational bottleneck and this theoretical challenge by descent uniformly over Clarke subgradients and stationarity for idealized gradient flow under the stated assumptions. We haven’t seen these problems be solved for dim > 10
 
 AI Reviewer
 
-We appreciate your comments, majority of these questions have answers in the appendix, we will further clarify and improve our writing.
+We appreciate your comments, majority of these questions have answers in the appendix, we have further clarified and improved our writing
 
-– Clarify discrete vs continuous time difference
+On Clarke Jacobian selection in proof: We prove against all Clarke Jacobians, hence no selection is needed and this makes our results strong and novel
 
-Please see response to 8Gh9
+On separate JFB’s and DYS's benefit: We cover these exact points under final discussion on page 22 and 23 of the appendix
 
-– Properly state theory scope
+On implementation details and hyperparameters:These are reported in the appendix from page 18 onwards, we have incorporated them to the main text as best as we can
 
-We mention this when introducing assumps, we will polish writing to better reflect scope.
+On Asm 3 rank condition and claims: Please see response to EuaX
 
-– Justify Clarke Jacobian selection in proof
+On writing, proof notation, theory scope and related work: We believe we extensively differentiated from existing work in method design, literature review and appendix. We have changed writing to address all mentioned points
 
-We prove against all Clarke Jacobians, hence no selection is needed and this makes our results strong and novel.
-
-– Isolate JFB’s and DYS's benefit
-
-We cover these exact points under final discussion on page 22 and 23 of the appendix.
-
-– Report implementation details and hyperparameters
-
-These are all reported in the appendix from page 18 onwards, we will incorporate them to the main text as best as we can.
-
-– Clarify Assumption 3 rank condition and relevant claims
-
-Please see response to EuaX
-
-– Differentiate from related works
-
-We believe we did extensively in method design, literature review and appendix, we will further clarify.
-
-– Define CBF config and initialization used in experiments.
-
-All details are included in the appendix, we will clarify in the main text as well.
-
-– Clarify proof notation and structure
-
-We will adjust and polish as recommended, thank you.
-
-– Fix minor consistency issues
-
-We thank the reviewer and will address them.
+On disc. vs. cont. time: Our theory is cont. time. Gap exist under discretization as is standard in CBF theory, we inherit the guarantee in cont. time. Note we do not observe safety violations in any numerical testing. Thm 12 establishes convergence in gradient flow. Due to nonsmooth CBF layer at every time step rendering most analysis tools infeasible, we have to circumvent them with new techniques from nonsmooth analysis, GD convergence is to our knowledge, simply impossible. Similarly, no divergent runs in training. Adjusting solver tolerance or st can help if violations occur. We clarified these point in draft
 
 AC message:
 
-We thank the reviewers and the AC for their time and constructive feedback. In summary: We thank the reviewers and AC for overseeing the review process. We believe we have extremely strong responses to all questions raised, which we summarize as follows:
+We thank the reviewers and the AC for their time and constructive feedback.
 
-1. Contribution: we prove descent for all Clarke Jacobians of a trajectory objective with a nonsmooth safety layer at every time step, and DYS-JFB makes this training scalable: 100 quadcopters (1,200 states) train within the GPU budget where the baselines do not. See our response to 4Ksj. We believe the reviewers misread the importance of our work. Our theory is novel and strong, leveraging new techniques to derive new and strong results, its not a simple combination of existing work. Numerically we solve problems previously impossible. Please refer to response to 4Ksj for more details.
-2. We added two experiments: a soft-penalty policy with a test-time filter as an extra baseline (see ELP6), and a test with pairwise constraints coupling agents (see EuaX). Results are consistent with the paper. Experiments on new robot models are future work. We have added two numerical experiments and results to further strengthen our claims and address reviewer concerns. Including additional baseline comparisons showing the advantages of our method against soft penalty policies with test time filters only, and a new setting where we test coupling between agents with nonstationary obstacles, results also consistent with the paper. See responses to 4Ksj and EuaX. As we have covered many popular dynamics in path planning, experiments on new models while possible, is beyond the scope of this work.
-3. The remaining questions are mostly about clarity, and many are answered in the appendix. We have and will improve the writing to clarify the contributions and scope, and to address points of confusion. We will also move implementation details from the appendix to the main text as far as space allows.
-4. The remaining questions are relatively minor and most have answers in the appendix. We have and will improve the writing in clarifying the contributions and scope, and address points of confusion. We will also try our best to incorporate implementation details from appendix to main text.
+* We want to flag two points in 8Gh9’s review that we believe merit clarification. First, model-based training is compatible with end-to-end learning: our policy is trained from trajectory costs through the dynamics and CBF-QP layers, as other reviewers recognize. Second, DC3’s authors describe their method as “overkill for solving convex quadratic programs” and recommend specialized alternatives (Donti et al., 2021, §4.1), supporting CVXPYLayers as a direct baseline for the same CBF-QP. We also tested DC3 in response to the review and found no gains, as detailed in our rebuttal. We omitted this quote there due to the character limit.
+* We believe the reviews understate our contributions. 1. Our theory derives novel, critical results using new techniques, not merely combining existing work. Numerically, we tackle problems beyond existing methods’ limit (see 4Ksj). 2. We added 2 new experiments comparing against soft penalties with test-time filters and testing agent coupling, both supporting our claims (see ELP5, EuaX). More are also planned. 3. Remaining concerns largely relate to clarity, with many answers already in the appendix. We have revised the text to clarify contributions and scope, moving implementation details to the main text where space permits.
 
-We believe all points are well addressed with no outstanding concerns, weI thank you again for your time and effort.
+We believe all points are well addressed with no outstanding concerns, we thank you again for your time.
 
 **

@@ -77,7 +77,7 @@ class AutogradCBF:
 # ----------------------------------------------------------------------------------------------
 class CoupledDoubleIntegrators:
     def __init__(self, n_agent=3, d=0.7, gamma=1.0, center=(1.5, 1.5), radius=math.sqrt(8.0),
-                 z0_std=5e-2, cbf=None, vel_weight=1.0, margin=0.0):
+                 z0_std=5e-2, cbf=None, vel_weight=1.0, margin=0.0, target_rot_deg=None):
         """
         n_agent    number of agents N
         d          safety distance (used by the default BallCBF)
@@ -89,6 +89,9 @@ class CoupledDoubleIntegrators:
         margin     safety margin eps >= 0: the CBF enforces distance >= d + eps (the repo's obstacle examples use
                    eps_safe = 0.1-0.15); the quantities reported as 'true' safety (min_h_true, min_pair_distance)
                    always refer to the margin-free distance d.  Default 0 = no margin.
+        target_rot_deg  None (default): every agent has the same target `center` (the original experiment).
+                   A number: agent i's own target is the point on the start circle at (start angle of i + target_rot_deg);
+                   180 = antipodal swap (straight paths cross at the centre), 170 = slightly asymmetric swap.
         """
         self.n = int(n_agent)
         self.d = float(d)
@@ -106,6 +109,11 @@ class CoupledDoubleIntegrators:
         self.state_dim = 4 * self.n                  # n in the tex
         self.control_dim = 2 * self.n                # m in the tex
         self.p_target = self.center.view(1, 2)       # common target for every agent
+        self.target_rot_deg = target_rot_deg
+        if target_rot_deg is not None:                # per-agent targets, shape (N, 2); terminal_cost broadcasts over the batch
+            ang = -2 * math.pi * torch.arange(self.n, device=device) / self.n + math.radians(float(target_rot_deg))
+            self.p_target = torch.stack([self.center[0] + self.radius * torch.cos(ang),
+                                         self.center[1] + self.radius * torch.sin(ang)], dim=-1)
 
     # ---- state helpers --------------------------------------------------------------------
     def split_state(self, z):
@@ -194,10 +202,13 @@ class CoupledDoubleIntegrators:
         """Terminal packing diagnostics (meaningful for the ball barrier): see PLAN.md Section 6."""
         pos, _ = self.split_state(z)
         e_pos = 0.5 * ((pos - self.p_target.unsqueeze(0)) ** 2).sum(dim=(1, 2))            # (B,)
-        out = dict(
-            pos_cost=float(e_pos.mean()),
-            centroid_offset=float((pos.mean(dim=1) - self.p_target).norm(dim=-1).mean()),
-        )
+        out = dict(pos_cost=float(e_pos.mean()))
+        if self.p_target.shape[0] != 1:               # per-agent targets: the common-target packing floor does not apply
+            if isinstance(self.cbf, BallCBF):
+                dist = (pos[:, self.pair_i] - pos[:, self.pair_j]).norm(dim=-1)
+                out["min_pair_distance"] = float(dist.min())
+            return out
+        out["centroid_offset"] = float((pos.mean(dim=1) - self.p_target).norm(dim=-1).mean())
         if isinstance(self.cbf, BallCBF):
             dist = (pos[:, self.pair_i] - pos[:, self.pair_j]).norm(dim=-1)                # (B,c)
             floor = (self.n - 1) * self.d ** 2 / 4.0                                       # bound of PLAN.md Sec. 6
@@ -302,8 +313,13 @@ def plot_rollout(problem, traj, path, sample=0, dt=0.2):
         ax[0].plot(x[a, 0, 0], x[a, 1, 0], 'o', color=colors[a])
         ax[0].plot(x[a, 0, -1], x[a, 1, -1], '*', color=colors[a], ms=13)
         ax[0].add_patch(plt.Circle((x[a, 0, -1], x[a, 1, -1]), problem.d / 2, fill=False, color=colors[a], ls=':'))
-    c = problem.center.cpu().numpy()
-    ax[0].plot(c[0], c[1], 'kx', ms=10, label='common target')
+    if problem.p_target.shape[0] == 1:
+        c = problem.center.cpu().numpy()
+        ax[0].plot(c[0], c[1], 'kx', ms=10, label='common target')
+    else:
+        tg = problem.p_target.cpu().numpy()
+        for a in range(n):
+            ax[0].plot(tg[a, 0], tg[a, 1], 'x', color=colors[a], ms=10)
     ax[0].set_aspect('equal'); ax[0].set_title('paths (o start, * end, dotted: radius d/2)')
     ax[0].legend(fontsize=8)
     tt = np.arange(x.shape[-1]) * dt

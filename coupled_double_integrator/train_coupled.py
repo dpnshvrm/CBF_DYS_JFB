@@ -33,6 +33,8 @@ parser.add_argument("--n_agent", type=int, default=3)
 parser.add_argument("--d", type=float, default=0.7, help="safety distance between every pair")
 parser.add_argument("--gamma", type=float, default=1.0, help="HOCBF class-K slope")
 parser.add_argument("--z0_std", type=float, default=5e-2)
+parser.add_argument("--target_rot_deg", type=float, default=None,
+                    help="None: common target (original). Number: agent i targets the circle point at (its start angle + this); 180 = antipodal swap")
 parser.add_argument("--margin", type=float, default=0.0,
                     help="safety margin eps: the CBF enforces distance >= d + eps (repo obstacles use 0.1-0.15); reports use d")
 parser.add_argument("--projector", choices=["dys", "cvxpy_hard", "cvxpy_slack", "dc3"], default="dys",
@@ -75,14 +77,15 @@ torch.manual_seed(args.seed)
 _mode = args.grad_mode if args.projector == "dys" else args.projector
 if args.projector == "dc3":
     _mode = f"dc3_t{args.dc3_steps}_lr{args.dc3_lr:g}" + (f"_pen{args.viol_penalty:g}" if args.viol_penalty > 0 else "")
-_tag = (f"_m{args.margin:g}" if args.margin > 0 else "") + (f"_w{args.alpha_terminal_final:g}" if args.alpha_terminal_final != 500.0 else "")
+_tag = (f"_swap{args.target_rot_deg:g}" if args.target_rot_deg is not None else "") + (f"_m{args.margin:g}" if args.margin > 0 else "") + (f"_w{args.alpha_terminal_final:g}" if args.alpha_terminal_final != 500.0 else "")
 out_dir = args.out_dir or os.path.join(_HERE, "runs", f"N{args.n_agent}_d{args.d}_{_mode}{_tag}_seed{args.seed}")
 os.makedirs(out_dir, exist_ok=True)
 with open(os.path.join(out_dir, "args.json"), "w") as fh:
     json.dump(vars(args), fh, indent=2)
 
 prob = CoupledDoubleIntegrators(n_agent=args.n_agent, d=args.d, gamma=args.gamma, z0_std=args.z0_std,
-                                vel_weight=args.vel_weight, margin=args.margin)
+                                vel_weight=args.vel_weight, margin=args.margin,
+                                target_rot_deg=args.target_rot_deg)
 nt = int(round(args.T / args.dt))
 net = ControlNet(input_dim=prob.state_dim + 1, hidden_dim=args.hidden_dim,
                  output_dim=prob.control_dim, n_blocks=args.n_blocks).to(device)
