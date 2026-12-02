@@ -1,0 +1,98 @@
+{
+  "args": {
+    "n_agent": 3,
+    "d": 0.7,
+    "gamma": 1.0,
+    "z0_std": 0.05,
+    "rot_deg": 170.0,
+    "kp": 1.0,
+    "kd": 1.5,
+    "T": 10.0,
+    "dts": "0.2,0.02",
+    "n_eval": 256,
+    "eval_seed": 12345,
+    "dys_alpha": 0.5,
+    "dys_max_iter": 5000,
+    "dys_tol": 0.005,
+    "stuck_dist": 0.3,
+    "stuck_speed": 0.05
+  },
+  "results": {
+    "0.2": {
+      "filtered": {
+        "running_cost": 27.65594482421875,
+        "terminal_cost": 0.0002955157251562923,
+        "min_pair_distance": 1.9662524461746216,
+        "median_min_pair_distance": 2.0814554691314697,
+        "safe_rollout_fraction": 1.0,
+        "final_dist_to_target_mean": 0.005403121467679739,
+        "final_dist_to_target_max": 0.007983945310115814,
+        "stuck_rollout_fraction": 0.0,
+        "steps_with_correction_fraction": 0.3400000035762787,
+        "mean_active_fraction": 0.31507813930511475,
+        "time_window_majority_active": [
+          0.0,
+          3.2
+        ],
+        "filter_residual_max": 0.004997372627258301,
+        "dys_iters_max": 398
+      },
+      "raw": {
+        "running_cost": 54.38547897338867,
+        "terminal_cost": 1.3360642697080038e-05,
+        "min_pair_distance": 0.3314983546733856,
+        "median_min_pair_distance": 0.4357740581035614,
+        "safe_rollout_fraction": 0.0,
+        "final_dist_to_target_mean": 0.002344224601984024,
+        "final_dist_to_target_max": 0.002405592706054449,
+        "stuck_rollout_fraction": 0.0,
+        "steps_with_correction_fraction": 0.10000000149011612,
+        "mean_active_fraction": 0.10000000149011612,
+        "time_window_majority_active": [
+          0.0,
+          1.0
+        ],
+        "filter_residual_max": 0.0,
+        "dys_iters_max": 0
+      }
+    },
+    "0.02": {
+      "filtered": {
+        "running_cost": 26.194644927978516,
+        "terminal_cost": 0.0008929615141823888,
+        "min_pair_distance": 1.8972488641738892,
+        "median_min_pair_distance": 2.010991096496582,
+        "safe_rollout_fraction": 1.0,
+        "final_dist_to_target_mean": 0.01275442074984312,
+        "final_dist_to_target_max": 0.016917163506150246,
+        "stuck_rollout_fraction": 0.0,
+        "steps_with_correction_fraction": 0.328000009059906,
+        "mean_active_fraction": 0.3097812533378601,
+        "time_window_majority_active": [
+          0.0,
+          3.1
+        ],
+        "filter_residual_max": 0.004997730255126953,
+        "dys_iters_max": 375
+      },
+      "raw": {
+        "running_cost": 48.15306091308594,
+        "terminal_cost": 2.7227888494962826e-05,
+        "min_pair_distance": 0.3120746612548828,
+        "median_min_pair_distance": 0.4009802043437958,
+        "safe_rollout_fraction": 0.0,
+        "final_dist_to_target_mean": 0.003936177119612694,
+        "final_dist_to_target_max": 0.00403893506154418,
+        "stuck_rollout_fraction": 0.0,
+        "steps_with_correction_fraction": 0.09600000083446503,
+        "mean_active_fraction": 0.09430468827486038,
+        "time_window_majority_active": [
+          0.0,
+          0.9400000000000001
+        ],
+        "filter_residual_max": 0.0,
+        "dys_iters_max": 0
+      }
+    }
+  }
+}
