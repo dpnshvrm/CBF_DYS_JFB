@@ -1,0 +1,37 @@
+{
+  "run": "coupled_double_integrator/runs/N3_d0.7_dc3_t10_lr0.01_pen5_swap170_seed0",
+  "weights": "best_safe_control_net.pth",
+  "filter": "dc3",
+  "n_eval": 256,
+  "eval_seed": 12345,
+  "d": 0.7,
+  "margin": 0.0,
+  "results": {
+    "0.2": {
+      "running_cost": 20.380943298339844,
+      "terminal_cost": 3.8509788513183594,
+      "min_pair_distance": 0.8250539302825928,
+      "median_min_pair_distance": 0.9452614188194275,
+      "min_h_true": 0.1907140016555786,
+      "safe_rollout_fraction": 1.0,
+      "pos_cost_minus_floor": null,
+      "side_error_max": null,
+      "dys_iters_max": null,
+      "filter_failures": 0,
+      "filter_residual_max": 0.0024807751178741455
+    },
+    "0.02": {
+      "running_cost": 14.850194931030273,
+      "terminal_cost": 9.255117416381836,
+      "min_pair_distance": 0.6659246683120728,
+      "median_min_pair_distance": 0.7531372308731079,
+      "min_h_true": -0.04654434323310852,
+      "safe_rollout_fraction": 0.98046875,
+      "pos_cost_minus_floor": null,
+      "side_error_max": null,
+      "dys_iters_max": null,
+      "filter_failures": 0,
+      "filter_residual_max": 0.21115146577358246
+    }
+  }
+}
