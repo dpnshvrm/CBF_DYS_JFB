@@ -1,0 +1,37 @@
+{
+  "run": "coupled_double_integrator/runs/N3_d0.7_cvxpy_hard_swap170_seed0",
+  "weights": "final_control_net.pth",
+  "filter": "cvxpy_hard",
+  "n_eval": 256,
+  "eval_seed": 12345,
+  "d": 0.7,
+  "margin": 0.0,
+  "results": {
+    "0.2": {
+      "running_cost": 21.599952697753906,
+      "terminal_cost": 0.056044235825538635,
+      "min_pair_distance": 0.7348226308822632,
+      "median_min_pair_distance": 0.8606199026107788,
+      "min_h_true": 0.049964308738708496,
+      "safe_rollout_fraction": 1.0,
+      "pos_cost_minus_floor": null,
+      "side_error_max": null,
+      "dys_iters_max": null,
+      "filter_failures": 0,
+      "filter_residual_max": 0.007602691650390625
+    },
+    "0.02": {
+      "running_cost": 20.015281677246094,
+      "terminal_cost": 0.08513270318508148,
+      "min_pair_distance": 0.7280937433242798,
+      "median_min_pair_distance": 0.8161479234695435,
+      "min_h_true": 0.040120482444763184,
+      "safe_rollout_fraction": 1.0,
+      "pos_cost_minus_floor": null,
+      "side_error_max": null,
+      "dys_iters_max": null,
+      "filter_failures": 0,
+      "filter_residual_max": 0.012738227844238281
+    }
+  }
+}

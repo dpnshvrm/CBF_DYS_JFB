@@ -1,15 +1,15 @@
 {
-  "running_cost": 32.889060974121094,
-  "terminal_cost": 54.7825813293457,
-  "min_h_over_rollouts": 0.13918131589889526,
-  "min_h_true_over_rollouts": 0.13918131589889526,
-  "min_psi1_over_rollouts": 0.05757066607475281,
-  "active_fraction": 0.4821093678474426,
+  "running_cost": 15.838743209838867,
+  "terminal_cost": 0.002089093439280987,
+  "min_h_over_rollouts": 0.16073191165924072,
+  "min_h_true_over_rollouts": 0.16073191165924072,
+  "min_psi1_over_rollouts": 0.05239042639732361,
+  "active_fraction": 0.6047656536102295,
   "dys_iters_max": 0,
-  "dys_residual_max": 0.002147763967514038,
-  "sigma_min_active": 2.05664324760437,
+  "dys_residual_max": 0.0023894309997558594,
+  "sigma_min_active": 1.980417013168335,
   "proj_fail": 0,
-  "pos_cost": 47.92814636230469,
-  "min_pair_distance": 1.0846716165542603,
-  "best_safe_epoch": 3
+  "pos_cost": 0.0011437784414738417,
+  "min_pair_distance": 4.6784138679504395,
+  "best_safe_epoch": 2717
 }
