@@ -1,0 +1,15 @@
+{
+  "running_cost": 35.8568115234375,
+  "terminal_cost": 10.147462844848633,
+  "min_h_over_rollouts": 1.1574962139129639,
+  "min_h_true_over_rollouts": 1.1574962139129639,
+  "min_psi1_over_rollouts": 0.28888368606567383,
+  "active_fraction": 0.3082031309604645,
+  "dys_iters_max": 10,
+  "dys_residual_max": 0.39485371112823486,
+  "sigma_min_active": 4.542434215545654,
+  "proj_fail": 0,
+  "pos_cost": 5.238886833190918,
+  "min_pair_distance": 2.44846773147583,
+  "best_safe_epoch": 11
+}

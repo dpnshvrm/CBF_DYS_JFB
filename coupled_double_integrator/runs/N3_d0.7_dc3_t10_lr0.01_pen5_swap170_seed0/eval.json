@@ -1,0 +1,16 @@
+{
+  "running_cost": Infinity,
+  "terminal_cost": Infinity,
+  "min_h_over_rollouts": -0.2553929090499878,
+  "min_h_true_over_rollouts": -0.2553929090499878,
+  "min_psi1_over_rollouts": NaN,
+  "active_fraction": 0.3396874964237213,
+  "dys_iters_max": 10,
+  "dys_residual_max": 1.2500755766730587e+28,
+  "sigma_min_active": 60.454124450683594,
+  "proj_fail": 0,
+  "pos_cost": Infinity,
+  "min_pair_distance": 5.138963222503662,
+  "best_safe_epoch": 57,
+  "diverged_epoch": 212
+}

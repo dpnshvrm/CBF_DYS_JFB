@@ -1,0 +1,242 @@
+device=cuda  N=3  pairs c=3  state dim=12  control dim=6  net params=101638  steps=50
+epoch     1 total=7.8807e+03 L=2.3223e+02 G=3.8242e+02 w=20 active=0.09 min_h=7.116e+00 min_psi1=4.468e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=7.116e+00 fail=0 pen=2.20e-07 t=0.34s
+epoch     2 total=3.9402e+03 L=7.3612e+01 G=1.9333e+02 w=20 active=0.51 min_h=9.182e-01 min_psi1=4.903e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=9.182e-01 fail=0 pen=6.00e-07 t=0.39s
+epoch     3 total=1.9426e+03 L=3.4227e+01 G=9.5421e+01 w=20 active=0.70 min_h=2.122e-01 min_psi1=5.042e-02 iters=  10 res=3.3e-02 sig_act=2.43e+00 h_true=2.122e-01 fail=0 pen=5.56e-05 t=0.48s
+epoch     4 total=1.1218e+03 L=3.0245e+01 G=5.4576e+01 w=20 active=0.60 min_h=4.473e-01 min_psi1=2.206e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=4.473e-01 fail=0 pen=8.40e-07 t=0.46s
+epoch     5 total=1.7051e+03 L=4.7995e+01 G=8.2857e+01 w=20 active=0.60 min_h=6.749e-01 min_psi1=4.475e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=6.749e-01 fail=0 pen=7.20e-07 t=0.48s
+epoch     6 total=1.3646e+03 L=3.1982e+01 G=6.6631e+01 w=20 active=0.69 min_h=5.197e-01 min_psi1=4.127e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.197e-01 fail=0 pen=8.60e-07 t=0.52s
+epoch     7 total=6.0176e+02 L=2.2485e+01 G=2.8964e+01 w=20 active=0.53 min_h=5.546e-01 min_psi1=3.163e-01 iters=  10 res=0.0e+00 sig_act=3.24e+00 h_true=5.546e-01 fail=0 pen=6.60e-07 t=0.49s
+epoch     8 total=4.8561e+02 L=2.6449e+01 G=2.2958e+01 w=20 active=0.32 min_h=1.022e+00 min_psi1=5.738e-01 iters=  10 res=0.0e+00 sig_act=5.61e+00 h_true=1.022e+00 fail=0 pen=4.20e-07 t=0.42s
+epoch     9 total=4.0113e+02 L=2.7821e+01 G=1.8665e+01 w=20 active=0.24 min_h=1.744e+00 min_psi1=9.947e-01 iters=  10 res=0.0e+00 sig_act=6.43e+00 h_true=1.744e+00 fail=0 pen=2.60e-07 t=0.36s
+epoch    10 total=3.4734e+02 L=2.8954e+01 G=1.5919e+01 w=20 active=0.29 min_h=6.246e-01 min_psi1=3.027e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=6.246e-01 fail=0 pen=4.40e-07 t=0.40s
+epoch    11 total=4.4248e+02 L=3.0320e+01 G=1.6486e+01 w=25 active=0.46 min_h=5.437e-01 min_psi1=2.277e-01 iters=  10 res=0.0e+00 sig_act=3.51e+00 h_true=5.437e-01 fail=0 pen=5.60e-07 t=0.43s
+epoch    12 total=4.2322e+02 L=3.2253e+01 G=1.5639e+01 w=25 active=0.44 min_h=5.435e-01 min_psi1=2.471e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.435e-01 fail=0 pen=5.00e-07 t=0.42s
+epoch    13 total=3.5115e+02 L=3.4122e+01 G=1.2681e+01 w=25 active=0.38 min_h=3.928e-01 min_psi1=1.658e-01 iters=  10 res=0.0e+00 sig_act=5.97e+00 h_true=3.928e-01 fail=0 pen=5.00e-07 t=0.42s
+epoch    14 total=3.0804e+02 L=3.6675e+01 G=1.0855e+01 w=25 active=0.14 min_h=1.038e+00 min_psi1=5.140e-01 iters=  10 res=0.0e+00 sig_act=5.16e+00 h_true=1.038e+00 fail=0 pen=2.80e-07 t=0.37s
+epoch    15 total=3.0212e+02 L=3.8567e+01 G=1.0542e+01 w=25 active=0.21 min_h=1.132e+00 min_psi1=5.954e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.132e+00 fail=0 pen=3.20e-07 t=0.38s
+epoch    16 total=3.1453e+02 L=3.9850e+01 G=1.0987e+01 w=25 active=0.23 min_h=7.657e-01 min_psi1=3.983e-01 iters=  10 res=0.0e+00 sig_act=8.35e+00 h_true=7.657e-01 fail=0 pen=3.20e-07 t=0.38s
+epoch    17 total=3.1284e+02 L=4.0013e+01 G=1.0913e+01 w=25 active=0.29 min_h=5.469e-01 min_psi1=2.794e-01 iters=  10 res=0.0e+00 sig_act=3.15e+00 h_true=5.469e-01 fail=0 pen=3.60e-07 t=0.38s
+epoch    18 total=2.8490e+02 L=3.8507e+01 G=9.8557e+00 w=25 active=0.41 min_h=3.365e-01 min_psi1=1.719e-01 iters=  10 res=0.0e+00 sig_act=2.93e+00 h_true=3.365e-01 fail=0 pen=6.00e-07 t=0.45s
+epoch    19 total=2.4583e+02 L=3.5410e+01 G=8.4167e+00 w=25 active=0.55 min_h=2.547e-01 min_psi1=1.290e-01 iters=  10 res=0.0e+00 sig_act=2.57e+00 h_true=2.547e-01 fail=0 pen=6.20e-07 t=0.45s
+epoch    20 total=2.4772e+02 L=3.2803e+01 G=8.5966e+00 w=25 active=0.59 min_h=2.672e-01 min_psi1=1.373e-01 iters=  10 res=0.0e+00 sig_act=2.55e+00 h_true=2.672e-01 fail=0 pen=6.20e-07 t=0.45s
+epoch    21 total=4.0373e+02 L=2.8071e+01 G=1.2522e+01 w=30 active=0.70 min_h=1.008e-01 min_psi1=5.084e-02 iters=  10 res=1.2e-03 sig_act=2.42e+00 h_true=1.008e-01 fail=0 pen=2.51e-06 t=0.52s
+epoch    22 total=6.1800e+02 L=2.5307e+01 G=1.9756e+01 w=30 active=0.74 min_h=1.061e-01 min_psi1=1.375e-02 iters=  10 res=5.0e-03 sig_act=2.22e+00 h_true=1.061e-01 fail=0 pen=3.46e-05 t=0.52s
+epoch    23 total=6.3208e+02 L=2.6126e+01 G=2.0198e+01 w=30 active=0.59 min_h=3.501e-01 min_psi1=2.122e-01 iters=  10 res=0.0e+00 sig_act=3.01e+00 h_true=3.501e-01 fail=0 pen=6.60e-07 t=0.46s
+epoch    24 total=6.0178e+02 L=2.5523e+01 G=1.9209e+01 w=30 active=0.55 min_h=4.775e-01 min_psi1=2.782e-01 iters=  10 res=0.0e+00 sig_act=3.13e+00 h_true=4.775e-01 fail=0 pen=6.00e-07 t=0.45s
+epoch    25 total=5.5682e+02 L=2.3478e+01 G=1.7778e+01 w=30 active=0.56 min_h=4.708e-01 min_psi1=2.640e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=4.708e-01 fail=0 pen=5.80e-07 t=0.43s
+epoch    26 total=5.1277e+02 L=2.1595e+01 G=1.6372e+01 w=30 active=0.56 min_h=4.231e-01 min_psi1=2.126e-01 iters=  10 res=0.0e+00 sig_act=2.90e+00 h_true=4.231e-01 fail=0 pen=6.00e-07 t=0.39s
+epoch    27 total=4.9074e+02 L=1.9572e+01 G=1.5706e+01 w=30 active=0.60 min_h=2.830e-01 min_psi1=1.388e-01 iters=  10 res=0.0e+00 sig_act=2.65e+00 h_true=2.830e-01 fail=0 pen=6.40e-07 t=0.40s
+epoch    28 total=4.8605e+02 L=1.8162e+01 G=1.5596e+01 w=30 active=0.63 min_h=4.740e-02 min_psi1=-2.006e-02 iters=  10 res=3.6e-02 sig_act=2.10e+00 h_true=4.740e-02 fail=0 pen=5.63e-05 t=0.44s
+epoch    29 total=5.2730e+02 L=1.7078e+01 G=1.7007e+01 w=30 active=0.87 min_h=2.856e-02 min_psi1=-4.007e-02 iters=  10 res=6.6e-02 sig_act=2.06e+00 h_true=2.856e-02 fail=0 pen=2.77e-03 t=0.46s
+epoch    30 total=5.6425e+02 L=1.6539e+01 G=1.8257e+01 w=30 active=0.86 min_h=5.370e-02 min_psi1=2.113e-03 iters=  10 res=1.2e-02 sig_act=2.11e+00 h_true=5.370e-02 fail=0 pen=4.82e-04 t=0.46s
+epoch    31 total=6.9306e+02 L=1.6885e+01 G=1.9319e+01 w=35 active=0.44 min_h=5.996e-02 min_psi1=3.639e-03 iters=  10 res=1.3e-02 sig_act=2.12e+00 h_true=5.996e-02 fail=0 pen=6.99e-04 t=0.41s
+epoch    32 total=8.1317e+02 L=1.7435e+01 G=2.2735e+01 w=35 active=0.39 min_h=1.065e-01 min_psi1=2.293e-02 iters=  10 res=6.4e-03 sig_act=2.22e+00 h_true=1.065e-01 fail=0 pen=2.33e-04 t=0.37s
+epoch    33 total=8.2756e+02 L=1.8231e+01 G=2.3124e+01 w=35 active=0.37 min_h=1.102e-01 min_psi1=3.447e-02 iters=  10 res=4.0e-03 sig_act=2.29e+00 h_true=1.102e-01 fail=0 pen=6.51e-05 t=0.39s
+epoch    34 total=7.2890e+02 L=1.9401e+01 G=2.0271e+01 w=35 active=0.45 min_h=1.199e-01 min_psi1=2.881e-02 iters=  10 res=7.0e-03 sig_act=2.25e+00 h_true=1.199e-01 fail=0 pen=2.30e-04 t=0.45s
+epoch    35 total=6.8844e+02 L=2.0165e+01 G=1.9093e+01 w=35 active=0.57 min_h=5.919e-02 min_psi1=-1.001e-02 iters=  10 res=4.9e-02 sig_act=2.00e+00 h_true=5.919e-02 fail=0 pen=2.90e-03 t=0.43s
+epoch    36 total=4.7123e+02 L=2.2115e+01 G=1.2831e+01 w=35 active=0.56 min_h=2.361e-02 min_psi1=-4.058e-02 iters=  10 res=7.3e-02 sig_act=2.05e+00 h_true=2.361e-02 fail=0 pen=6.11e-03 t=0.48s
+epoch    37 total=2.2737e+02 L=2.8286e+01 G=5.6881e+00 w=35 active=0.30 min_h=3.072e-01 min_psi1=1.750e-01 iters=  10 res=0.0e+00 sig_act=2.62e+00 h_true=3.072e-01 fail=0 pen=3.80e-07 t=0.41s
+epoch    38 total=2.1306e+02 L=3.7102e+01 G=5.0273e+00 w=35 active=0.25 min_h=5.061e-01 min_psi1=2.743e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.061e-01 fail=0 pen=3.20e-07 t=0.38s
+epoch    39 total=3.1759e+02 L=4.3927e+01 G=7.8190e+00 w=35 active=0.25 min_h=5.617e-01 min_psi1=3.359e-01 iters=  10 res=0.0e+00 sig_act=4.96e+00 h_true=5.617e-01 fail=0 pen=3.20e-07 t=0.40s
+epoch    40 total=3.6578e+02 L=4.5067e+01 G=9.1632e+00 w=35 active=0.30 min_h=4.762e-01 min_psi1=3.110e-01 iters=  10 res=1.3e-03 sig_act=3.93e+00 h_true=4.762e-01 fail=0 pen=1.19e-06 t=0.40s
+epoch    41 total=4.7558e+02 L=4.0295e+01 G=1.0882e+01 w=40 active=0.44 min_h=1.494e-01 min_psi1=2.825e-02 iters=  10 res=1.6e-02 sig_act=2.30e+00 h_true=1.494e-01 fail=0 pen=9.36e-05 t=0.47s
+epoch    42 total=5.0374e+02 L=3.5665e+01 G=1.1702e+01 w=40 active=0.46 min_h=1.912e-01 min_psi1=6.578e-02 iters=  10 res=2.7e-03 sig_act=2.43e+00 h_true=1.912e-01 fail=0 pen=5.54e-06 t=0.45s
+epoch    43 total=5.0240e+02 L=3.3217e+01 G=1.1730e+01 w=40 active=0.51 min_h=1.911e-01 min_psi1=4.630e-02 iters=  10 res=8.9e-03 sig_act=2.39e+00 h_true=1.911e-01 fail=0 pen=2.37e-05 t=0.46s
+epoch    44 total=5.3034e+02 L=3.1359e+01 G=1.2475e+01 w=40 active=0.52 min_h=2.458e-01 min_psi1=8.029e-02 iters=  10 res=4.2e-03 sig_act=2.52e+00 h_true=2.458e-01 fail=0 pen=3.99e-06 t=0.46s
+epoch    45 total=5.5475e+02 L=3.0082e+01 G=1.3117e+01 w=40 active=0.61 min_h=2.036e-01 min_psi1=5.422e-02 iters=  10 res=5.0e-03 sig_act=2.46e+00 h_true=2.036e-01 fail=0 pen=5.01e-06 t=0.47s
+epoch    46 total=4.7537e+02 L=2.9089e+01 G=1.1157e+01 w=40 active=0.61 min_h=3.120e-01 min_psi1=1.797e-01 iters=  10 res=2.8e-03 sig_act=2.67e+00 h_true=3.120e-01 fail=0 pen=2.42e-06 t=0.46s
+epoch    47 total=3.0669e+02 L=2.9995e+01 G=6.9174e+00 w=40 active=0.45 min_h=3.328e-01 min_psi1=1.755e-01 iters=  10 res=0.0e+00 sig_act=3.20e+00 h_true=3.328e-01 fail=0 pen=6.00e-07 t=0.45s
+epoch    48 total=2.0840e+02 L=3.2205e+01 G=4.4050e+00 w=40 active=0.36 min_h=6.912e-01 min_psi1=4.279e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=6.912e-01 fail=0 pen=4.00e-07 t=0.39s
+epoch    49 total=2.0613e+02 L=3.4185e+01 G=4.2986e+00 w=40 active=0.35 min_h=6.737e-01 min_psi1=3.991e-01 iters=  10 res=0.0e+00 sig_act=3.25e+00 h_true=6.737e-01 fail=0 pen=4.00e-07 t=0.40s
+epoch    50 total=1.8915e+02 L=3.2038e+01 G=3.9279e+00 w=40 active=0.40 min_h=5.558e-01 min_psi1=3.432e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.558e-01 fail=0 pen=4.80e-07 t=0.41s
+epoch    51 total=1.9432e+02 L=3.1469e+01 G=3.6189e+00 w=45 active=0.41 min_h=6.352e-01 min_psi1=3.785e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=6.352e-01 fail=0 pen=4.80e-07 t=0.36s
+epoch    52 total=1.8402e+02 L=3.0310e+01 G=3.4159e+00 w=45 active=0.46 min_h=6.426e-01 min_psi1=3.872e-01 iters=  10 res=0.0e+00 sig_act=3.29e+00 h_true=6.426e-01 fail=0 pen=5.40e-07 t=0.37s
+epoch    53 total=2.1454e+02 L=2.7808e+01 G=4.1496e+00 w=45 active=0.48 min_h=5.053e-01 min_psi1=2.990e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.053e-01 fail=0 pen=5.80e-07 t=0.38s
+epoch    54 total=2.4132e+02 L=2.6259e+01 G=4.7791e+00 w=45 active=0.51 min_h=3.512e-01 min_psi1=1.980e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=3.512e-01 fail=0 pen=6.80e-07 t=0.40s
+epoch    55 total=1.9159e+02 L=2.5868e+01 G=3.6827e+00 w=45 active=0.48 min_h=5.173e-01 min_psi1=3.048e-01 iters=  10 res=0.0e+00 sig_act=3.30e+00 h_true=5.173e-01 fail=0 pen=6.00e-07 t=0.39s
+epoch    56 total=1.6787e+02 L=2.5379e+01 G=3.1665e+00 w=45 active=0.49 min_h=5.464e-01 min_psi1=3.126e-01 iters=  10 res=0.0e+00 sig_act=3.12e+00 h_true=5.464e-01 fail=0 pen=5.80e-07 t=0.38s
+epoch    57 total=1.6479e+02 L=2.3106e+01 G=3.1485e+00 w=45 active=0.52 min_h=4.239e-01 min_psi1=2.284e-01 iters=  10 res=0.0e+00 sig_act=8.50e+00 h_true=4.239e-01 fail=0 pen=6.20e-07 t=0.39s
+epoch    58 total=1.9481e+02 L=2.0368e+01 G=3.8765e+00 w=45 active=0.51 min_h=2.717e-01 min_psi1=1.431e-01 iters=  10 res=0.0e+00 sig_act=2.61e+00 h_true=2.717e-01 fail=0 pen=6.40e-07 t=0.43s
+epoch    59 total=2.1155e+02 L=1.8974e+01 G=4.2794e+00 w=45 active=0.56 min_h=2.849e-01 min_psi1=1.379e-01 iters=  10 res=0.0e+00 sig_act=2.88e+00 h_true=2.849e-01 fail=0 pen=6.60e-07 t=0.44s
+epoch    60 total=2.3083e+02 L=1.7649e+01 G=4.7374e+00 w=45 active=0.55 min_h=2.751e-01 min_psi1=1.505e-01 iters=  10 res=0.0e+00 sig_act=2.87e+00 h_true=2.751e-01 fail=0 pen=6.80e-07 t=0.41s
+epoch    61 total=2.5747e+02 L=1.7079e+01 G=4.8078e+00 w=50 active=0.52 min_h=2.912e-01 min_psi1=1.762e-01 iters=  10 res=0.0e+00 sig_act=3.07e+00 h_true=2.912e-01 fail=0 pen=6.20e-07 t=0.39s
+epoch    62 total=2.4176e+02 L=1.7053e+01 G=4.4940e+00 w=50 active=0.48 min_h=3.511e-01 min_psi1=1.893e-01 iters=  10 res=0.0e+00 sig_act=2.78e+00 h_true=3.511e-01 fail=0 pen=5.80e-07 t=0.39s
+epoch    63 total=2.5953e+02 L=1.6530e+01 G=4.8601e+00 w=50 active=0.52 min_h=2.536e-01 min_psi1=1.367e-01 iters=  10 res=0.0e+00 sig_act=2.54e+00 h_true=2.536e-01 fail=0 pen=6.80e-07 t=0.41s
+epoch    64 total=2.9628e+02 L=1.5408e+01 G=5.6175e+00 w=50 active=0.65 min_h=2.280e-01 min_psi1=1.267e-01 iters=  10 res=2.4e-04 sig_act=2.50e+00 h_true=2.280e-01 fail=0 pen=8.92e-07 t=0.42s
+epoch    65 total=4.3075e+02 L=1.3054e+01 G=8.3539e+00 w=50 active=0.73 min_h=1.084e-01 min_psi1=5.853e-02 iters=  10 res=2.1e-02 sig_act=2.22e+00 h_true=1.084e-01 fail=0 pen=3.82e-04 t=0.45s
+epoch    66 total=7.4362e+02 L=1.0332e+01 G=1.4664e+01 w=50 active=0.81 min_h=-3.385e-02 min_psi1=-1.243e-01 iters=  10 res=2.0e-01 sig_act=1.51e+00 h_true=-3.385e-02 fail=0 pen=1.36e-02 t=0.48s
+epoch    67 total=7.9632e+02 L=9.6307e+00 G=1.5733e+01 w=50 active=0.73 min_h=-3.976e-03 min_psi1=-4.465e-02 iters=  10 res=7.0e-02 sig_act=1.84e+00 h_true=-3.976e-03 fail=0 pen=6.69e-03 t=0.46s
+epoch    68 total=8.0735e+02 L=9.2072e+00 G=1.5963e+01 w=50 active=0.63 min_h=8.004e-03 min_psi1=-1.457e-02 iters=  10 res=2.7e-02 sig_act=1.82e+00 h_true=8.004e-03 fail=0 pen=2.55e-03 t=0.44s
+epoch    69 total=8.0403e+02 L=9.0814e+00 G=1.5898e+01 w=50 active=0.60 min_h=-2.653e-02 min_psi1=-6.830e-02 iters=  10 res=9.5e-02 sig_act=1.82e+00 h_true=-2.653e-02 fail=0 pen=6.15e-03 t=0.42s
+epoch    70 total=7.3620e+02 L=9.2423e+00 G=1.4538e+01 w=50 active=0.59 min_h=-5.109e-03 min_psi1=-4.550e-02 iters=  10 res=7.4e-02 sig_act=1.70e+00 h_true=-5.109e-03 fail=0 pen=7.22e-03 t=0.44s
+epoch    71 total=6.6001e+02 L=9.6079e+00 G=1.1825e+01 w=55 active=0.63 min_h=4.274e-03 min_psi1=-3.192e-02 iters=  10 res=4.8e-02 sig_act=1.93e+00 h_true=4.274e-03 fail=0 pen=3.08e-03 t=0.46s
+epoch    72 total=5.4556e+02 L=1.0141e+01 G=9.7348e+00 w=55 active=0.69 min_h=7.065e-02 min_psi1=3.113e-02 iters=  10 res=2.5e-02 sig_act=2.14e+00 h_true=7.065e-02 fail=0 pen=1.16e-03 t=0.45s
+epoch    73 total=5.5699e+02 L=9.9045e+00 G=9.9467e+00 w=55 active=0.61 min_h=4.250e-02 min_psi1=5.917e-03 iters=  10 res=5.0e-02 sig_act=2.07e+00 h_true=4.250e-02 fail=0 pen=3.13e-03 t=0.42s
+epoch    74 total=4.7350e+02 L=1.0380e+01 G=8.4204e+00 w=55 active=0.60 min_h=1.345e-01 min_psi1=7.171e-02 iters=  10 res=5.0e-03 sig_act=2.33e+00 h_true=1.345e-01 fail=0 pen=9.60e-05 t=0.43s
+epoch    75 total=4.4300e+02 L=1.0836e+01 G=7.8575e+00 w=55 active=0.68 min_h=1.226e-01 min_psi1=6.948e-02 iters=  10 res=5.0e-03 sig_act=2.37e+00 h_true=1.226e-01 fail=0 pen=7.80e-06 t=0.44s
+epoch    76 total=3.9828e+02 L=1.1622e+01 G=7.0302e+00 w=55 active=0.68 min_h=1.529e-01 min_psi1=9.182e-02 iters=  10 res=3.2e-04 sig_act=2.36e+00 h_true=1.529e-01 fail=0 pen=1.01e-06 t=0.43s
+epoch    77 total=4.7100e+02 L=1.0999e+01 G=8.3636e+00 w=55 active=0.76 min_h=1.020e-01 min_psi1=6.434e-02 iters=  10 res=1.6e-02 sig_act=2.19e+00 h_true=1.020e-01 fail=0 pen=3.21e-04 t=0.46s
+epoch    78 total=7.0483e+02 L=9.5827e+00 G=1.2639e+01 w=55 active=0.92 min_h=-1.031e-01 min_psi1=-1.616e-01 iters=  10 res=2.1e-01 sig_act=1.43e+00 h_true=-1.031e-01 fail=0 pen=2.35e-02 t=0.49s
+epoch    79 total=8.9256e+02 L=8.4357e+00 G=1.6073e+01 w=55 active=0.60 min_h=-8.017e-02 min_psi1=-1.715e-01 iters=  10 res=2.7e-01 sig_act=1.40e+00 h_true=-8.017e-02 fail=0 pen=2.59e-02 t=0.42s
+epoch    80 total=8.8236e+02 L=8.9638e+00 G=1.5878e+01 w=55 active=0.44 min_h=-1.240e-02 min_psi1=-1.173e-01 iters=  10 res=2.3e-01 sig_act=1.45e+00 h_true=-1.240e-02 fail=0 pen=2.74e-02 t=0.39s
+epoch    81 total=5.7168e+02 L=1.3876e+01 G=9.2968e+00 w=60 active=0.45 min_h=3.426e-01 min_psi1=1.321e-01 iters=  10 res=2.1e-02 sig_act=2.13e+00 h_true=3.426e-01 fail=0 pen=3.05e-04 t=0.40s
+epoch    82 total=6.4201e+02 L=1.5201e+01 G=1.0447e+01 w=60 active=0.38 min_h=2.515e-01 min_psi1=1.302e-01 iters=  10 res=1.1e-02 sig_act=2.32e+00 h_true=2.515e-01 fail=0 pen=4.70e-05 t=0.39s
+epoch    83 total=7.3612e+02 L=1.6134e+01 G=1.2000e+01 w=60 active=0.52 min_h=2.180e-01 min_psi1=6.745e-02 iters=  10 res=2.1e-02 sig_act=2.43e+00 h_true=2.180e-01 fail=0 pen=6.96e-05 t=0.39s
+epoch    84 total=6.4822e+02 L=1.8139e+01 G=1.0501e+01 w=60 active=0.53 min_h=1.586e-01 min_psi1=2.003e-02 iters=  10 res=6.1e-02 sig_act=2.33e+00 h_true=1.586e-01 fail=0 pen=5.89e-04 t=0.40s
+epoch    85 total=5.4145e+02 L=2.1083e+01 G=8.6726e+00 w=60 active=0.51 min_h=8.912e-02 min_psi1=-3.728e-02 iters=  10 res=1.2e-01 sig_act=2.11e+00 h_true=8.912e-02 fail=0 pen=1.23e-03 t=0.42s
+epoch    86 total=6.1431e+02 L=2.0745e+01 G=9.8927e+00 w=60 active=0.58 min_h=6.733e-02 min_psi1=-5.950e-02 iters=  10 res=1.4e-01 sig_act=1.93e+00 h_true=6.733e-02 fail=0 pen=1.28e-03 t=0.42s
+epoch    87 total=9.3607e+02 L=1.5524e+01 G=1.5342e+01 w=60 active=0.67 min_h=2.918e-02 min_psi1=-7.172e-02 iters=  10 res=1.8e-01 sig_act=1.70e+00 h_true=2.918e-02 fail=0 pen=7.25e-03 t=0.43s
+epoch    88 total=9.1252e+02 L=1.7077e+01 G=1.4924e+01 w=60 active=0.68 min_h=1.899e-01 min_psi1=5.575e-02 iters=  10 res=2.8e-02 sig_act=2.38e+00 h_true=1.899e-01 fail=0 pen=7.92e-05 t=0.43s
+epoch    89 total=7.3501e+02 L=2.3431e+01 G=1.1860e+01 w=60 active=0.73 min_h=5.900e-02 min_psi1=-8.470e-02 iters=  10 res=2.1e-01 sig_act=1.86e+00 h_true=5.900e-02 fail=0 pen=1.79e-03 t=0.45s
+epoch    90 total=5.9501e+02 L=2.7815e+01 G=9.4530e+00 w=60 active=0.73 min_h=8.291e-02 min_psi1=-5.149e-02 iters=  10 res=1.7e-01 sig_act=2.18e+00 h_true=8.291e-02 fail=0 pen=2.17e-03 t=0.45s
+epoch    91 total=3.5137e+02 L=3.2534e+01 G=4.9052e+00 w=65 active=0.55 min_h=4.263e-01 min_psi1=2.590e-01 iters=  10 res=0.0e+00 sig_act=3.01e+00 h_true=4.263e-01 fail=0 pen=6.80e-07 t=0.41s
+epoch    92 total=3.2958e+02 L=2.7030e+01 G=4.6546e+00 w=65 active=0.57 min_h=4.091e-01 min_psi1=2.544e-01 iters=  10 res=0.0e+00 sig_act=3.21e+00 h_true=4.091e-01 fail=0 pen=7.20e-07 t=0.42s
+epoch    93 total=4.2240e+02 L=1.8723e+01 G=6.2104e+00 w=65 active=0.68 min_h=9.742e-02 min_psi1=3.314e-02 iters=  10 res=6.0e-02 sig_act=2.20e+00 h_true=9.742e-02 fail=0 pen=1.25e-04 t=0.47s
+epoch    94 total=8.5737e+02 L=1.3266e+01 G=1.2986e+01 w=65 active=0.71 min_h=1.727e-01 min_psi1=7.655e-02 iters=  10 res=1.3e-03 sig_act=2.40e+00 h_true=1.727e-01 fail=0 pen=1.28e-05 t=0.42s
+epoch    95 total=1.1224e+03 L=1.0029e+01 G=1.7114e+01 w=65 active=0.24 min_h=2.761e-01 min_psi1=1.120e-01 iters=  10 res=0.0e+00 sig_act=2.72e+00 h_true=2.761e-01 fail=0 pen=3.00e-07 t=0.32s
+epoch    96 total=2.1281e+03 L=4.5154e+00 G=3.2670e+01 w=65 active=0.00 min_h=4.064e+00 min_psi1=3.265e+00 iters=   0 res=0.0e+00 sig_act=inf h_true=4.064e+00 fail=0 pen=0.00e+00 t=0.27s
+epoch    97 total=2.1439e+03 L=2.9046e+00 G=3.2938e+01 w=65 active=0.04 min_h=5.767e+00 min_psi1=3.323e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=5.767e+00 fail=0 pen=6.00e-08 t=0.27s
+epoch    98 total=2.1550e+03 L=1.0200e+01 G=3.2996e+01 w=65 active=0.16 min_h=6.041e+00 min_psi1=3.353e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=6.041e+00 fail=0 pen=2.00e-07 t=0.30s
+epoch    99 total=2.7555e+03 L=2.0824e+01 G=4.2072e+01 w=65 active=0.22 min_h=5.032e+00 min_psi1=2.879e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=5.032e+00 fail=0 pen=2.40e-07 t=0.30s
+epoch   100 total=2.4222e+03 L=2.3049e+01 G=3.6910e+01 w=65 active=0.31 min_h=3.833e+00 min_psi1=1.944e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=3.833e+00 fail=0 pen=3.40e-07 t=0.32s
+epoch   101 total=1.4228e+03 L=1.7669e+01 G=2.0073e+01 w=70 active=0.30 min_h=3.237e+00 min_psi1=1.734e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=3.237e+00 fail=0 pen=3.40e-07 t=0.33s
+epoch   102 total=9.6240e+02 L=1.2509e+01 G=1.3570e+01 w=70 active=0.29 min_h=2.473e+00 min_psi1=1.463e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=2.473e+00 fail=0 pen=3.20e-07 t=0.32s
+epoch   103 total=1.4502e+03 L=8.2294e+00 G=2.0600e+01 w=70 active=0.52 min_h=1.229e+00 min_psi1=7.300e-01 iters=  10 res=4.9e-04 sig_act=5.16e+00 h_true=1.229e+00 fail=0 pen=8.25e-07 t=0.37s
+epoch   104 total=1.9166e+03 L=5.4480e+00 G=2.7303e+01 w=70 active=0.52 min_h=6.792e-01 min_psi1=2.893e-01 iters=  10 res=1.4e-03 sig_act=3.30e+00 h_true=6.792e-01 fail=0 pen=1.44e-06 t=0.37s
+epoch   105 total=1.4013e+03 L=1.2845e+01 G=1.9835e+01 w=70 active=0.33 min_h=1.467e+00 min_psi1=8.456e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.467e+00 fail=0 pen=3.60e-07 t=0.33s
+epoch   106 total=1.7757e+03 L=1.0068e+01 G=2.5223e+01 w=70 active=0.54 min_h=7.589e-01 min_psi1=4.619e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=7.589e-01 fail=0 pen=5.80e-07 t=0.39s
+epoch   107 total=1.5627e+03 L=9.5673e+00 G=2.2188e+01 w=70 active=0.55 min_h=6.650e-01 min_psi1=3.958e-01 iters=  10 res=0.0e+00 sig_act=3.39e+00 h_true=6.650e-01 fail=0 pen=6.00e-07 t=0.40s
+epoch   108 total=1.1206e+03 L=1.0266e+01 G=1.5861e+01 w=70 active=0.49 min_h=9.146e-01 min_psi1=5.313e-01 iters=  10 res=0.0e+00 sig_act=5.02e+00 h_true=9.146e-01 fail=0 pen=5.20e-07 t=0.41s
+epoch   109 total=8.7593e+02 L=8.9700e+00 G=1.2385e+01 w=70 active=0.57 min_h=6.922e-01 min_psi1=4.281e-01 iters=  10 res=2.1e-03 sig_act=3.93e+00 h_true=6.922e-01 fail=0 pen=2.06e-06 t=0.41s
+epoch   110 total=1.1897e+03 L=3.9560e+00 G=1.6939e+01 w=70 active=0.77 min_h=2.716e-01 min_psi1=1.360e-01 iters=  10 res=1.5e-01 sig_act=1.93e+00 h_true=2.716e-01 fail=0 pen=1.71e-03 t=0.44s
+epoch   111 total=1.2200e+03 L=3.9737e+00 G=1.6214e+01 w=75 active=0.78 min_h=3.932e-01 min_psi1=2.328e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=3.932e-01 fail=0 pen=8.20e-07 t=0.44s
+epoch   112 total=9.1279e+02 L=5.7912e+00 G=1.2093e+01 w=75 active=0.66 min_h=3.402e-01 min_psi1=2.307e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=3.402e-01 fail=0 pen=7.80e-07 t=0.43s
+epoch   113 total=9.3193e+02 L=5.7102e+00 G=1.2350e+01 w=75 active=0.63 min_h=2.683e-01 min_psi1=1.319e-01 iters=  10 res=0.0e+00 sig_act=2.74e+00 h_true=2.683e-01 fail=0 pen=6.80e-07 t=0.40s
+epoch   114 total=1.3467e+03 L=5.3589e+00 G=1.7884e+01 w=75 active=0.78 min_h=5.734e-02 min_psi1=9.472e-03 iters=  10 res=5.0e-02 sig_act=2.11e+00 h_true=5.734e-02 fail=0 pen=1.47e-03 t=0.45s
+epoch   115 total=1.8571e+03 L=6.0456e+00 G=2.4680e+01 w=75 active=0.84 min_h=-1.909e-04 min_psi1=-7.224e-02 iters=  10 res=1.3e-01 sig_act=2.01e+00 h_true=-1.909e-04 fail=0 pen=1.02e-02 t=0.46s
+epoch   116 total=2.4080e+03 L=7.1227e+00 G=3.2011e+01 w=75 active=0.32 min_h=6.192e-01 min_psi1=2.686e-01 iters=  10 res=0.0e+00 sig_act=6.63e+00 h_true=6.192e-01 fail=0 pen=3.60e-07 t=0.34s
+epoch   117 total=3.0746e+03 L=8.1134e+00 G=4.0887e+01 w=75 active=0.15 min_h=1.892e+00 min_psi1=1.104e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=1.892e+00 fail=0 pen=1.60e-07 t=0.28s
+epoch   118 total=3.5308e+03 L=9.0860e+00 G=4.6956e+01 w=75 active=0.12 min_h=2.718e+00 min_psi1=1.588e+00 iters=  10 res=0.0e+00 sig_act=9.47e+00 h_true=2.718e+00 fail=0 pen=1.40e-07 t=0.28s
+epoch   119 total=3.5356e+03 L=9.5519e+00 G=4.7014e+01 w=75 active=0.11 min_h=3.019e+00 min_psi1=1.808e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=3.019e+00 fail=0 pen=1.40e-07 t=0.28s
+epoch   120 total=3.2478e+03 L=9.6946e+00 G=4.3174e+01 w=75 active=0.09 min_h=3.503e+00 min_psi1=2.165e+00 iters=  10 res=0.0e+00 sig_act=1.05e+01 h_true=3.503e+00 fail=0 pen=1.40e-07 t=0.28s
+epoch   121 total=3.0630e+03 L=9.9577e+00 G=3.8164e+01 w=80 active=0.09 min_h=3.947e+00 min_psi1=2.489e+00 iters=  10 res=0.0e+00 sig_act=inf h_true=3.947e+00 fail=0 pen=1.20e-07 t=0.28s
+epoch   122 total=2.7420e+03 L=1.0438e+01 G=3.4145e+01 w=80 active=0.23 min_h=2.342e+00 min_psi1=7.790e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=2.342e+00 fail=0 pen=2.60e-07 t=0.30s
+epoch   123 total=2.5149e+03 L=1.1054e+01 G=3.1298e+01 w=80 active=0.29 min_h=1.503e+00 min_psi1=5.375e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.503e+00 fail=0 pen=3.40e-07 t=0.32s
+epoch   124 total=2.2900e+03 L=1.2233e+01 G=2.8473e+01 w=80 active=0.32 min_h=8.674e-01 min_psi1=3.116e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=8.674e-01 fail=0 pen=3.80e-07 t=0.33s
+epoch   125 total=2.0733e+03 L=1.4001e+01 G=2.5741e+01 w=80 active=0.31 min_h=5.382e-01 min_psi1=2.693e-01 iters=  10 res=0.0e+00 sig_act=3.26e+00 h_true=5.382e-01 fail=0 pen=3.80e-07 t=0.34s
+epoch   126 total=1.9408e+03 L=1.5278e+01 G=2.4069e+01 w=80 active=0.34 min_h=3.320e-01 min_psi1=1.587e-01 iters=  10 res=0.0e+00 sig_act=2.71e+00 h_true=3.320e-01 fail=0 pen=4.20e-07 t=0.35s
+epoch   127 total=1.8182e+03 L=1.4956e+01 G=2.2540e+01 w=80 active=0.40 min_h=2.436e-01 min_psi1=1.258e-01 iters=  10 res=1.2e-04 sig_act=2.50e+00 h_true=2.436e-01 fail=0 pen=5.37e-07 t=0.36s
+epoch   128 total=1.9157e+03 L=1.2257e+01 G=2.3793e+01 w=80 active=0.56 min_h=1.371e-02 min_psi1=-4.159e-02 iters=  10 res=1.1e-01 sig_act=1.99e+00 h_true=1.371e-02 fail=0 pen=3.79e-03 t=0.39s
+epoch   129 total=1.7736e+03 L=1.0976e+01 G=2.2032e+01 w=80 active=0.65 min_h=-5.430e-03 min_psi1=-6.063e-02 iters=  10 res=1.0e-01 sig_act=1.99e+00 h_true=-5.430e-03 fail=0 pen=5.81e-03 t=0.41s
+epoch   130 total=1.5275e+03 L=1.1072e+01 G=1.8955e+01 w=80 active=0.72 min_h=-4.130e-03 min_psi1=-1.314e-01 iters=  10 res=2.6e-01 sig_act=1.86e+00 h_true=-4.130e-03 fail=0 pen=7.74e-03 t=0.44s
+epoch   131 total=1.6107e+03 L=1.0871e+01 G=1.8821e+01 w=85 active=0.82 min_h=-5.601e-02 min_psi1=-1.739e-01 iters=  10 res=3.1e-01 sig_act=1.53e+00 h_true=-5.601e-02 fail=0 pen=2.04e-02 t=0.47s
+epoch   132 total=1.4868e+03 L=1.2544e+01 G=1.7345e+01 w=85 active=0.82 min_h=4.221e-02 min_psi1=-4.314e-02 iters=  10 res=1.4e-01 sig_act=1.89e+00 h_true=4.221e-02 fail=0 pen=8.58e-04 t=0.48s
+epoch   133 total=1.3512e+03 L=1.5383e+01 G=1.5716e+01 w=85 active=0.63 min_h=2.042e-01 min_psi1=1.266e-01 iters=  10 res=0.0e+00 sig_act=3.17e+00 h_true=2.042e-01 fail=0 pen=8.00e-07 t=0.43s
+epoch   134 total=1.4479e+03 L=1.3770e+01 G=1.6872e+01 w=85 active=0.79 min_h=5.285e-02 min_psi1=-4.664e-02 iters=  10 res=1.4e-01 sig_act=2.12e+00 h_true=5.285e-02 fail=0 pen=1.04e-03 t=0.47s
+epoch   135 total=1.4627e+03 L=1.3332e+01 G=1.7051e+01 w=85 active=0.85 min_h=2.711e-02 min_psi1=-9.779e-02 iters=  10 res=2.1e-01 sig_act=2.08e+00 h_true=2.711e-02 fail=0 pen=6.14e-03 t=0.46s
+epoch   136 total=1.5077e+03 L=1.2044e+01 G=1.7595e+01 w=85 active=0.77 min_h=1.810e-02 min_psi1=-7.235e-02 iters=  10 res=1.4e-01 sig_act=1.92e+00 h_true=1.810e-02 fail=0 pen=9.69e-03 t=0.44s
+epoch   137 total=1.4392e+03 L=1.1014e+01 G=1.6802e+01 w=85 active=0.81 min_h=7.801e-03 min_psi1=-9.252e-02 iters=  10 res=1.8e-01 sig_act=1.80e+00 h_true=7.801e-03 fail=0 pen=1.30e-02 t=0.45s
+epoch   138 total=1.2421e+03 L=1.1650e+01 G=1.4476e+01 w=85 active=0.88 min_h=2.255e-02 min_psi1=-3.374e-02 iters=  10 res=9.7e-02 sig_act=2.05e+00 h_true=2.255e-02 fail=0 pen=3.68e-03 t=0.47s
+epoch   139 total=1.1691e+03 L=1.2441e+01 G=1.3608e+01 w=85 active=0.86 min_h=4.960e-02 min_psi1=1.042e-02 iters=  10 res=3.3e-02 sig_act=2.09e+00 h_true=4.960e-02 fail=0 pen=2.79e-03 t=0.49s
+epoch   140 total=1.4047e+03 L=1.0824e+01 G=1.6398e+01 w=85 active=0.47 min_h=8.120e-02 min_psi1=2.129e-02 iters=  10 res=4.2e-03 sig_act=2.22e+00 h_true=8.120e-02 fail=0 pen=6.19e-05 t=0.37s
+epoch   141 total=1.9014e+03 L=9.7802e+00 G=2.1018e+01 w=90 active=0.36 min_h=1.898e-01 min_psi1=6.925e-02 iters=  10 res=0.0e+00 sig_act=2.64e+00 h_true=1.898e-01 fail=0 pen=3.80e-07 t=0.32s
+epoch   142 total=2.0509e+03 L=9.0131e+00 G=2.2688e+01 w=90 active=0.34 min_h=2.528e-01 min_psi1=9.734e-02 iters=  10 res=0.0e+00 sig_act=7.00e+00 h_true=2.528e-01 fail=0 pen=3.60e-07 t=0.33s
+epoch   143 total=1.8328e+03 L=8.2273e+00 G=2.0273e+01 w=90 active=0.35 min_h=2.695e-01 min_psi1=1.030e-01 iters=  10 res=0.0e+00 sig_act=2.94e+00 h_true=2.695e-01 fail=0 pen=4.00e-07 t=0.34s
+epoch   144 total=1.5518e+03 L=7.4574e+00 G=1.7160e+01 w=90 active=0.60 min_h=3.009e-01 min_psi1=1.158e-01 iters=  10 res=0.0e+00 sig_act=2.96e+00 h_true=3.009e-01 fail=0 pen=7.20e-07 t=0.40s
+epoch   145 total=1.3332e+03 L=7.9619e+00 G=1.4725e+01 w=90 active=0.68 min_h=3.446e-01 min_psi1=1.425e-01 iters=  10 res=7.2e-03 sig_act=2.91e+00 h_true=3.446e-01 fail=0 pen=1.47e-05 t=0.41s
+epoch   146 total=1.0708e+03 L=9.7933e+00 G=1.1789e+01 w=90 active=0.29 min_h=4.484e-01 min_psi1=2.119e-01 iters=  10 res=0.0e+00 sig_act=4.16e+00 h_true=4.484e-01 fail=0 pen=3.60e-07 t=0.34s
+epoch   147 total=1.0677e+03 L=1.0968e+01 G=1.1741e+01 w=90 active=0.28 min_h=4.071e-01 min_psi1=2.069e-01 iters=  10 res=0.0e+00 sig_act=5.35e+00 h_true=4.071e-01 fail=0 pen=3.60e-07 t=0.32s
+epoch   148 total=1.0273e+03 L=1.1976e+01 G=1.1282e+01 w=90 active=0.34 min_h=1.476e-01 min_psi1=5.034e-02 iters=  10 res=0.0e+00 sig_act=2.66e+00 h_true=1.476e-01 fail=0 pen=5.80e-07 t=0.39s
+epoch   149 total=9.6167e+02 L=1.2138e+01 G=1.0550e+01 w=90 active=0.66 min_h=5.871e-02 min_psi1=1.311e-02 iters=  10 res=5.9e-03 sig_act=2.17e+00 h_true=5.871e-02 fail=0 pen=7.58e-05 t=0.43s
+epoch   150 total=9.4642e+02 L=1.2118e+01 G=1.0381e+01 w=90 active=0.83 min_h=6.560e-03 min_psi1=-9.095e-03 iters=  10 res=2.3e-02 sig_act=2.00e+00 h_true=6.560e-03 fail=0 pen=2.62e-03 t=0.49s
+epoch   151 total=1.0808e+03 L=1.1423e+01 G=1.1256e+01 w=95 active=0.48 min_h=1.395e-02 min_psi1=-3.292e-02 iters=  10 res=6.0e-02 sig_act=2.03e+00 h_true=1.395e-02 fail=0 pen=3.82e-03 t=0.39s
+epoch   152 total=1.4221e+03 L=9.2638e+00 G=1.4872e+01 w=95 active=0.49 min_h=4.689e-02 min_psi1=-4.772e-02 iters=  10 res=1.9e-01 sig_act=1.68e+00 h_true=4.689e-02 fail=0 pen=3.43e-03 t=0.39s
+epoch   153 total=1.3360e+03 L=9.8420e+00 G=1.3959e+01 w=95 active=0.17 min_h=8.480e-01 min_psi1=4.634e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=8.480e-01 fail=0 pen=2.00e-07 t=0.30s
+epoch   154 total=1.3906e+03 L=1.0705e+01 G=1.4525e+01 w=95 active=0.13 min_h=5.476e-01 min_psi1=2.366e-01 iters=  10 res=0.0e+00 sig_act=7.94e+00 h_true=5.476e-01 fail=0 pen=4.20e-07 t=0.34s
+epoch   155 total=1.2727e+03 L=1.0516e+01 G=1.3286e+01 w=95 active=0.25 min_h=4.925e-01 min_psi1=2.107e-01 iters=  10 res=0.0e+00 sig_act=3.39e+00 h_true=4.925e-01 fail=0 pen=6.20e-07 t=0.39s
+epoch   156 total=1.1970e+03 L=9.7149e+00 G=1.2498e+01 w=95 active=0.39 min_h=4.364e-01 min_psi1=1.836e-01 iters=  10 res=0.0e+00 sig_act=3.60e+00 h_true=4.364e-01 fail=0 pen=6.60e-07 t=0.39s
+epoch   157 total=1.1755e+03 L=9.5291e+00 G=1.2273e+01 w=95 active=0.39 min_h=5.451e-01 min_psi1=2.325e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.451e-01 fail=0 pen=6.20e-07 t=0.39s
+epoch   158 total=1.1396e+03 L=9.9705e+00 G=1.1890e+01 w=95 active=0.40 min_h=7.217e-01 min_psi1=2.900e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=7.217e-01 fail=0 pen=5.40e-07 t=0.37s
+epoch   159 total=1.0569e+03 L=1.0828e+01 G=1.1011e+01 w=95 active=0.43 min_h=9.301e-01 min_psi1=3.842e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=9.301e-01 fail=0 pen=5.20e-07 t=0.37s
+epoch   160 total=9.0705e+02 L=1.1496e+01 G=9.4269e+00 w=95 active=0.51 min_h=7.484e-01 min_psi1=3.104e-01 iters=  10 res=0.0e+00 sig_act=5.19e+00 h_true=7.484e-01 fail=0 pen=6.00e-07 t=0.38s
+epoch   161 total=7.9783e+02 L=1.1497e+01 G=7.8633e+00 w=100 active=0.52 min_h=4.110e-01 min_psi1=1.852e-01 iters=  10 res=0.0e+00 sig_act=6.31e+00 h_true=4.110e-01 fail=0 pen=6.20e-07 t=0.39s
+epoch   162 total=1.0349e+03 L=1.0706e+01 G=1.0241e+01 w=100 active=0.61 min_h=-2.516e-02 min_psi1=-1.278e-01 iters=  10 res=2.3e-01 sig_act=1.85e+00 h_true=-2.516e-02 fail=0 pen=5.80e-03 t=0.42s
+epoch   163 total=1.4067e+03 L=9.2735e+00 G=1.3973e+01 w=100 active=0.74 min_h=3.558e-03 min_psi1=-9.695e-02 iters=  10 res=1.8e-01 sig_act=1.71e+00 h_true=3.558e-03 fail=0 pen=1.01e-02 t=0.43s
+epoch   164 total=9.4357e+02 L=1.1549e+01 G=9.3201e+00 w=100 active=0.65 min_h=6.330e-02 min_psi1=-2.407e-02 iters=  10 res=1.5e-01 sig_act=1.89e+00 h_true=6.330e-02 fail=0 pen=2.38e-03 t=0.45s
+epoch   165 total=8.6243e+02 L=1.1531e+01 G=8.5090e+00 w=100 active=0.67 min_h=1.970e-01 min_psi1=1.290e-01 iters=  10 res=1.1e-02 sig_act=2.38e+00 h_true=1.970e-01 fail=0 pen=3.36e-05 t=0.44s
+epoch   166 total=1.4534e+03 L=8.7033e+00 G=1.4447e+01 w=100 active=0.89 min_h=7.671e-02 min_psi1=1.034e-02 iters=  10 res=4.4e-02 sig_act=2.16e+00 h_true=7.671e-02 fail=0 pen=4.72e-04 t=0.48s
+epoch   167 total=1.4347e+03 L=7.0735e+00 G=1.4276e+01 w=100 active=0.62 min_h=8.693e-02 min_psi1=-6.530e-03 iters=  10 res=9.1e-02 sig_act=2.12e+00 h_true=8.693e-02 fail=0 pen=8.79e-04 t=0.41s
+epoch   168 total=1.3294e+03 L=6.2804e+00 G=1.3231e+01 w=100 active=0.41 min_h=6.525e-01 min_psi1=3.217e-01 iters=  10 res=3.6e-04 sig_act=3.51e+00 h_true=6.525e-01 fail=0 pen=6.86e-07 t=0.36s
+epoch   169 total=1.7204e+03 L=5.9234e+00 G=1.7145e+01 w=100 active=0.24 min_h=1.196e+00 min_psi1=6.278e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.196e+00 fail=0 pen=2.60e-07 t=0.31s
+epoch   170 total=2.0411e+03 L=5.4656e+00 G=2.0356e+01 w=100 active=0.23 min_h=1.319e+00 min_psi1=6.882e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.319e+00 fail=0 pen=2.60e-07 t=0.31s
+epoch   171 total=2.3102e+03 L=4.7568e+00 G=2.1956e+01 w=105 active=0.26 min_h=1.130e+00 min_psi1=5.910e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.130e+00 fail=0 pen=3.00e-07 t=0.31s
+epoch   172 total=2.4185e+03 L=3.9419e+00 G=2.2996e+01 w=105 active=0.35 min_h=4.525e-01 min_psi1=2.225e-01 iters=  10 res=0.0e+00 sig_act=3.71e+00 h_true=4.525e-01 fail=0 pen=4.40e-07 t=0.35s
+epoch   173 total=2.5274e+03 L=3.9566e+00 G=2.4033e+01 w=105 active=0.60 min_h=1.406e-01 min_psi1=2.108e-02 iters=  10 res=2.3e-02 sig_act=2.29e+00 h_true=1.406e-01 fail=0 pen=1.17e-04 t=0.40s
+epoch   174 total=2.0339e+03 L=5.5402e+00 G=1.9317e+01 w=105 active=0.36 min_h=6.378e-01 min_psi1=2.997e-01 iters=  10 res=0.0e+00 sig_act=4.05e+00 h_true=6.378e-01 fail=0 pen=4.60e-07 t=0.36s
+epoch   175 total=1.8128e+03 L=7.6647e+00 G=1.7192e+01 w=105 active=0.25 min_h=1.141e+00 min_psi1=5.747e-01 iters=  10 res=0.0e+00 sig_act=5.47e+00 h_true=1.141e+00 fail=0 pen=3.20e-07 t=0.32s
+epoch   176 total=1.7563e+03 L=9.7169e+00 G=1.6634e+01 w=105 active=0.23 min_h=1.488e+00 min_psi1=7.608e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.488e+00 fail=0 pen=2.80e-07 t=0.32s
+epoch   177 total=1.7171e+03 L=1.0959e+01 G=1.6249e+01 w=105 active=0.25 min_h=1.759e+00 min_psi1=9.123e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.759e+00 fail=0 pen=3.00e-07 t=0.32s
+epoch   178 total=1.5950e+03 L=1.1103e+01 G=1.5085e+01 w=105 active=0.32 min_h=1.619e+00 min_psi1=8.531e-01 iters=  10 res=0.0e+00 sig_act=6.25e+00 h_true=1.619e+00 fail=0 pen=3.80e-07 t=0.34s
+epoch   179 total=1.4625e+03 L=1.0445e+01 G=1.3829e+01 w=105 active=0.41 min_h=1.112e+00 min_psi1=7.269e-01 iters=  10 res=0.0e+00 sig_act=5.75e+00 h_true=1.112e+00 fail=0 pen=4.60e-07 t=0.36s
+epoch   180 total=1.4619e+03 L=9.0043e+00 G=1.3837e+01 w=105 active=0.57 min_h=4.385e-01 min_psi1=1.642e-01 iters=  10 res=2.4e-03 sig_act=3.27e+00 h_true=4.385e-01 fail=0 pen=1.46e-05 t=0.40s
+epoch   181 total=1.8030e+03 L=6.7014e+00 G=1.6330e+01 w=110 active=0.77 min_h=3.655e-01 min_psi1=1.311e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=3.655e-01 fail=0 pen=8.00e-07 t=0.42s
+epoch   182 total=2.1975e+03 L=5.2672e+00 G=1.9929e+01 w=110 active=0.82 min_h=4.405e-01 min_psi1=2.831e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=4.405e-01 fail=0 pen=8.20e-07 t=0.43s
+epoch   183 total=1.4684e+03 L=8.2849e+00 G=1.3273e+01 w=110 active=0.78 min_h=5.059e-01 min_psi1=2.173e-01 iters=  10 res=0.0e+00 sig_act=2.96e+00 h_true=5.059e-01 fail=0 pen=8.40e-07 t=0.44s
+epoch   184 total=1.2639e+03 L=1.0860e+01 G=1.1391e+01 w=110 active=0.51 min_h=4.426e-01 min_psi1=1.635e-01 iters=  10 res=0.0e+00 sig_act=3.10e+00 h_true=4.426e-01 fail=0 pen=6.80e-07 t=0.40s
+epoch   185 total=1.2679e+03 L=1.1776e+01 G=1.1419e+01 w=110 active=0.40 min_h=8.365e-01 min_psi1=4.327e-01 iters=  10 res=0.0e+00 sig_act=7.16e+00 h_true=8.365e-01 fail=0 pen=5.00e-07 t=0.37s
+epoch   186 total=1.2054e+03 L=1.1310e+01 G=1.0855e+01 w=110 active=0.39 min_h=9.778e-01 min_psi1=6.111e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=9.778e-01 fail=0 pen=4.40e-07 t=0.35s
+epoch   187 total=1.1338e+03 L=1.0165e+01 G=1.0215e+01 w=110 active=0.44 min_h=3.672e-01 min_psi1=1.353e-01 iters=  10 res=0.0e+00 sig_act=3.28e+00 h_true=3.672e-01 fail=0 pen=6.20e-07 t=0.39s
+epoch   188 total=1.2002e+03 L=8.2293e+00 G=1.0836e+01 w=110 active=0.77 min_h=1.337e-01 min_psi1=2.626e-02 iters=  10 res=1.0e-02 sig_act=2.28e+00 h_true=1.337e-01 fail=0 pen=2.17e-04 t=0.44s
+epoch   189 total=1.6640e+03 L=5.8963e+00 G=1.5074e+01 w=110 active=0.72 min_h=6.862e-02 min_psi1=-2.284e-02 iters=  10 res=7.4e-02 sig_act=1.61e+00 h_true=6.862e-02 fail=0 pen=2.28e-03 t=0.45s
+epoch   190 total=1.8950e+03 L=4.9685e+00 G=1.7181e+01 w=110 active=0.84 min_h=5.560e-03 min_psi1=-4.650e-02 iters=  10 res=6.8e-02 sig_act=2.01e+00 h_true=5.560e-03 fail=0 pen=8.75e-03 t=0.45s
+epoch   191 total=2.2835e+03 L=5.3330e+00 G=1.9810e+01 w=115 active=0.66 min_h=8.539e-02 min_psi1=3.410e-02 iters=  10 res=2.2e-02 sig_act=2.18e+00 h_true=8.539e-02 fail=0 pen=3.30e-04 t=0.43s
+epoch   192 total=2.4607e+03 L=5.8131e+00 G=2.1347e+01 w=115 active=0.61 min_h=2.089e-01 min_psi1=9.667e-02 iters=  10 res=5.0e-04 sig_act=2.45e+00 h_true=2.089e-01 fail=0 pen=1.24e-06 t=0.41s
+epoch   193 total=2.5769e+03 L=6.3738e+00 G=2.2352e+01 w=115 active=0.73 min_h=3.303e-01 min_psi1=1.489e-01 iters=  10 res=0.0e+00 sig_act=2.72e+00 h_true=3.303e-01 fail=0 pen=7.80e-07 t=0.43s
+epoch   194 total=2.6160e+03 L=7.1801e+00 G=2.2685e+01 w=115 active=0.70 min_h=4.027e-01 min_psi1=1.816e-01 iters=  10 res=0.0e+00 sig_act=2.82e+00 h_true=4.027e-01 fail=0 pen=8.00e-07 t=0.44s
+epoch   195 total=2.4987e+03 L=7.9296e+00 G=2.1659e+01 w=115 active=0.49 min_h=8.647e-01 min_psi1=3.656e-01 iters=  10 res=0.0e+00 sig_act=8.64e+00 h_true=8.647e-01 fail=0 pen=5.80e-07 t=0.38s
+epoch   196 total=2.6636e+03 L=8.3243e+00 G=2.3089e+01 w=115 active=0.51 min_h=1.253e+00 min_psi1=6.047e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.253e+00 fail=0 pen=6.00e-07 t=0.38s
+epoch   197 total=2.7207e+03 L=8.6915e+00 G=2.3583e+01 w=115 active=0.48 min_h=1.038e+00 min_psi1=5.279e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=1.038e+00 fail=0 pen=5.60e-07 t=0.38s
+epoch   198 total=2.6483e+03 L=9.1349e+00 G=2.2950e+01 w=115 active=0.44 min_h=1.055e+00 min_psi1=5.334e-01 iters=  10 res=0.0e+00 sig_act=4.78e+00 h_true=1.055e+00 fail=0 pen=5.20e-07 t=0.36s
+epoch   199 total=2.4565e+03 L=9.4102e+00 G=2.1279e+01 w=115 active=0.37 min_h=1.066e+00 min_psi1=5.375e-01 iters=  10 res=0.0e+00 sig_act=4.69e+00 h_true=1.066e+00 fail=0 pen=4.40e-07 t=0.35s
+epoch   200 total=2.2604e+03 L=9.0804e+00 G=1.9577e+01 w=115 active=0.44 min_h=7.437e-01 min_psi1=3.643e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=7.437e-01 fail=0 pen=5.00e-07 t=0.36s
+epoch   201 total=2.0486e+03 L=8.9145e+00 G=1.6998e+01 w=120 active=0.49 min_h=5.838e-01 min_psi1=2.858e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.838e-01 fail=0 pen=5.60e-07 t=0.37s
+epoch   202 total=1.9139e+03 L=8.4103e+00 G=1.5879e+01 w=120 active=0.71 min_h=5.561e-01 min_psi1=2.796e-01 iters=  10 res=0.0e+00 sig_act=3.73e+00 h_true=5.561e-01 fail=0 pen=8.40e-07 t=0.44s
+epoch   203 total=1.6021e+03 L=8.9821e+00 G=1.3276e+01 w=120 active=0.73 min_h=5.626e-01 min_psi1=2.784e-01 iters=  10 res=0.0e+00 sig_act=3.86e+00 h_true=5.626e-01 fail=0 pen=8.20e-07 t=0.44s
+epoch   204 total=1.2444e+03 L=1.0289e+01 G=1.0284e+01 w=120 active=0.66 min_h=5.500e-01 min_psi1=2.609e-01 iters=  10 res=0.0e+00 sig_act=3.21e+00 h_true=5.500e-01 fail=0 pen=7.80e-07 t=0.42s
+epoch   205 total=9.8528e+02 L=1.1439e+01 G=8.1153e+00 w=120 active=0.53 min_h=5.939e-01 min_psi1=2.757e-01 iters=  10 res=0.0e+00 sig_act=inf h_true=5.939e-01 fail=0 pen=6.40e-07 t=0.40s
+epoch   206 total=8.3060e+02 L=1.2614e+01 G=6.8165e+00 w=120 active=0.48 min_h=6.840e-01 min_psi1=3.101e-01 iters=  10 res=0.0e+00 sig_act=3.69e+00 h_true=6.840e-01 fail=0 pen=5.40e-07 t=0.36s
+epoch   207 total=7.2218e+02 L=1.3478e+01 G=5.9058e+00 w=120 active=0.45 min_h=7.744e-01 min_psi1=3.616e-01 iters=  10 res=0.0e+00 sig_act=4.71e+00 h_true=7.744e-01 fail=0 pen=5.00e-07 t=0.36s
+epoch   208 total=6.2326e+02 L=1.3215e+01 G=5.0837e+00 w=120 active=0.47 min_h=8.044e-01 min_psi1=3.769e-01 iters=  10 res=0.0e+00 sig_act=4.78e+00 h_true=8.044e-01 fail=0 pen=5.00e-07 t=0.36s
+epoch   209 total=1.2751e+03 L=4.2528e+01 G=1.0272e+01 w=120 active=0.65 min_h=5.135e-01 min_psi1=2.314e-01 iters=  10 res=0.0e+00 sig_act=3.08e+00 h_true=5.135e-01 fail=0 pen=7.80e-07 t=0.43s
+epoch   210 total=5.5413e+02 L=1.2451e+01 G=4.5140e+00 w=120 active=0.48 min_h=8.154e-01 min_psi1=3.777e-01 iters=  10 res=0.0e+00 sig_act=4.30e+00 h_true=8.154e-01 fail=0 pen=5.20e-07 t=0.36s
+epoch   211 total=5.9737e+02 L=1.3161e+01 G=4.6737e+00 w=125 active=0.45 min_h=1.005e+00 min_psi1=4.853e-01 iters=  10 res=0.0e+00 sig_act=5.16e+00 h_true=1.005e+00 fail=0 pen=5.00e-07 t=0.36s
+epoch 212: non-finite loss or gradient -> stopping before the update (training diverged)
+EVAL (final network): {
+  "running_cost": Infinity,
+  "terminal_cost": Infinity,
+  "min_h_over_rollouts": -0.2553929090499878,
+  "min_h_true_over_rollouts": -0.2553929090499878,
+  "min_psi1_over_rollouts": NaN,
+  "active_fraction": 0.3396874964237213,
+  "dys_iters_max": 10,
+  "dys_residual_max": 1.2500755766730587e+28,
+  "sigma_min_active": 60.454124450683594,
+  "proj_fail": 0,
+  "pos_cost": Infinity,
+  "min_pair_distance": 5.138963222503662
+}
+EVAL (best safe network (epoch 57)): {
+  "running_cost": 20.4390869140625,
+  "terminal_cost": 3.821737766265869,
+  "min_h_over_rollouts": 0.2510693073272705,
+  "min_h_true_over_rollouts": 0.2510693073272705,
+  "min_psi1_over_rollouts": 0.13205276429653168,
+  "active_fraction": 0.5026562213897705,
+  "dys_iters_max": 10,
+  "dys_residual_max": 0.005933821201324463,
+  "sigma_min_active": 2.560119152069092,
+  "proj_fail": 0,
+  "pos_cost": 2.444365978240967,
+  "min_pair_distance": 1.4876195192337036
+}
+saved to /ganga1/dverma2/CBF_DYS_JFB_dpnshvrm/coupled_double_integrator/runs/N3_d0.7_dc3_t10_lr0.01_pen5_swap170_seed0
